@@ -1,4 +1,4 @@
 # ICT-Portfolio
-Name: Sahir Shiraz
-Program: BS Software  Engineering
-Semester: 1
+<b>Name: Sahir Shiraz </b><br>
+<b>Program: BS Software  Engineering<b><br>
+<b>Semester: 1<b>
